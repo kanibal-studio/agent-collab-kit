@@ -137,8 +137,8 @@ the instruction and do not stop one that ignores it.
 ## Project context and license
 
 Prepared by [Kanibal Studio](https://github.com/kanibal-studio), associated with
-ALTA VISTA360, S.L.U. Our public sites are [K-Pulse](https://infos.kanibal-studio.com/),
-[Altavista360](https://altavista360.com), and
+ALTA VISTA360, S.L.U. Our public sites are
+[Altavista360](https://altavista360.com) and
 [Altavista Conseil](https://altavista-conseil.com). These links provide context;
 this local tool has no integration with those sites.
 
